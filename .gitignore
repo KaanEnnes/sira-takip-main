@@ -1,0 +1,9 @@
+# Bu ikisi asla public repoya (guncelle.bat sadece magaza-surumu icin
+# degil, tum repo icin gecerli olan origin) gitmemeli: tam-surum lisans
+# kontrolu icin master anahtarlar icerir, pro-wasm ise Gumroad'a satilan
+# Pro+ urunun kaynagi ve derlenmis WASM'idir. Ikisi de sadece Gumroad
+# uzerinden zip olarak dagitilir, GitHub'a hic cikmaz.
+/tam-surum/
+/pro-wasm/
+/pro-wasm-dagitim.zip
+/gelistirici-surumu/
